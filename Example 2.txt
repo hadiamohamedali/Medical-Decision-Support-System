@@ -1,0 +1,19 @@
+{
+  "Age": 32,
+  "Sex": 0,
+  "Cp": 1,
+  "Trestbps": 120,
+  "Chol": 180,
+  "Thalach": 140,
+  "Exang": 0,
+  "Oldpeak": 0.5,
+  "chronic": 0,
+  "pregnant": 1,
+  "Drug class": "Analgesic",
+  "Indications": "Pain relief",
+  "Dosage mg": 250,
+  "Administration route": "Oral",
+  "Contraindications": "Pregnancy",
+  "Warnings": "Monitor blood pressure",
+  "Approval year": 2015
+}

@@ -1,0 +1,19 @@
+{
+  "Age": 60,
+  "Sex": 1,
+  "Cp": 3,
+  "Trestbps": 145,
+  "Chol": 230,
+  "Thalach": 150,
+  "Exang": 0,
+  "Oldpeak": 2.0,
+  "chronic": 1,
+  "pregnant": 0,
+  "Drug class": "Antidepressant",
+  "Indications": "Allergy relief",
+  "Dosage mg": 260,
+  "Administration route": "Rectal",
+  "Contraindications": "Bleeding disorders",
+  "Warnings": "Avoid alcohol",
+  "Approval year": 2015
+}
